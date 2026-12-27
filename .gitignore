@@ -1,0 +1,8 @@
+.godot/
+export/
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+__pycache__/
+.claude/scheduled_tasks.lock

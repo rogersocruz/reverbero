@@ -1,0 +1,1279 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/usable.gd" id="1_jebxe"]
+[ext_resource type="PackedScene" path="res://assets/models/sandwich.glb" id="2_f6urk"]
+[ext_resource type="PackedScene" path="res://assets/models/milk_bottle.glb" id="3_orfo0"]
+[ext_resource type="PackedScene" path="res://assets/models/banana.glb" id="4_8w21y"]
+[ext_resource type="PackedScene" path="res://assets/models/binoculars.glb" id="5_ak54g"]
+[ext_resource type="PackedScene" path="res://assets/models/music_box.glb" id="6_yqpgg"]
+[ext_resource type="PackedScene" path="res://assets/models/bandage.glb" id="7_mmmvi"]
+[ext_resource type="PackedScene" path="res://assets/models/whistle.glb" id="8_mvqw5"]
+[ext_resource type="PackedScene" path="res://assets/models/chalk.glb" id="9_fww4m"]
+[ext_resource type="PackedScene" path="res://assets/models/candle.glb" id="10_sshe8"]
+[ext_resource type="PackedScene" path="res://assets/models/soap.glb" id="11_we3i6"]
+[ext_resource type="PackedScene" path="res://assets/models/newspaper.glb" id="12_8w21y"]
+[ext_resource type="PackedScene" path="res://assets/models/pear.glb" id="12_bkamd"]
+[ext_resource type="PackedScene" path="res://assets/models/orange.glb" id="13_a0avv"]
+[ext_resource type="PackedScene" path="res://assets/models/revolver.glb" id="13_ak54g"]
+[ext_resource type="PackedScene" path="res://assets/models/carrot.glb" id="14_denda"]
+[ext_resource type="PackedScene" path="res://assets/models/cartridges.glb" id="14_yqpgg"]
+[ext_resource type="PackedScene" path="res://assets/models/grapes.glb" id="15_iyx6c"]
+[ext_resource type="PackedScene" path="res://assets/models/cigarettes.glb" id="15_mvqw5"]
+[ext_resource type="PackedScene" path="res://assets/models/cheese.glb" id="16_4hcbx"]
+[ext_resource type="PackedScene" path="res://assets/models/liquor.glb" id="16_fww4m"]
+[ext_resource type="PackedScene" path="res://assets/models/lighter.glb" id="16_sshe8"]
+[ext_resource type="PackedScene" path="res://assets/models/egg.glb" id="17_0j4tv"]
+[ext_resource type="PackedScene" path="res://assets/models/alcohol.glb" id="17_bkamd"]
+[ext_resource type="PackedScene" path="res://assets/models/axe.glb" id="18_a0avv"]
+[ext_resource type="PackedScene" path="res://assets/models/juice_box.glb" id="18_qoljc"]
+[ext_resource type="PackedScene" path="res://assets/models/gas_can.glb" id="19_denda"]
+[ext_resource type="PackedScene" path="res://assets/models/cake_slice.glb" id="19_h4k6p"]
+[ext_resource type="PackedScene" path="res://assets/models/biscuit.glb" id="20_v12iy"]
+[ext_resource type="PackedScene" path="res://assets/models/thermos.glb" id="21_buvny"]
+[ext_resource type="PackedScene" path="res://assets/models/bun.glb" id="22_b8klg"]
+[ext_resource type="PackedScene" path="res://assets/models/hand_bell.glb" id="23_22bic"]
+[ext_resource type="PackedScene" path="res://assets/models/sponge.glb" id="24_dy6pq"]
+[ext_resource type="PackedScene" path="res://assets/models/beer.glb" id="27_sshe8"]
+[ext_resource type="PackedScene" path="res://assets/models/powder.glb" id="28_we3i6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bkamd"]
+size = Vector3(0.12, 0.05, 0.108)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a0avv"]
+size = Vector3(0.077, 0.21, 0.07506945)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_denda"]
+size = Vector3(0.1707585, 0.054452877, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iyx6c"]
+size = Vector3(0.122, 0.052646108, 0.123500004)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4hcbx"]
+size = Vector3(0.151, 0.065, 0.089)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0j4tv"]
+size = Vector3(0.073, 0.052, 0.055)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qoljc"]
+size = Vector3(0.060356766, 0.05, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h4k6p"]
+size = Vector3(0.05, 0.05, 0.075)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v12iy"]
+size = Vector3(0.11458145, 0.133, 0.090602316)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_buvny"]
+resource_name = "ambar"
+shading_mode = 0
+albedo_color = Color(0.81960785, 0.56078434, 0.2901961, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_b8klg"]
+material = SubResource("StandardMaterial3D_buvny")
+radius = 0.007
+height = 0.034
+radial_segments = 8
+rings = 4
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_22bic"]
+size = Vector3(0.085, 0.05, 0.055)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dy6pq"]
+size = Vector3(0.29, 0.05, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n2saq"]
+size = Vector3(0.05, 0.14015716, 0.20720361)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e62gw"]
+size = Vector3(0.0765, 0.05, 0.0515)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xtex8"]
+size = Vector3(0.29, 0.05, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t6lfs"]
+size = Vector3(0.0568, 0.089, 0.05226089)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a2iy3"]
+size = Vector3(0.050499998, 0.056, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fmf78"]
+resource_name = "ambar"
+shading_mode = 0
+albedo_color = Color(0.81960785, 0.56078434, 0.2901961, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_0qqo5"]
+material = SubResource("StandardMaterial3D_fmf78")
+radius = 0.007
+height = 0.034
+radial_segments = 8
+rings = 4
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0a6uh"]
+size = Vector3(0.0712, 0.216, 0.06941487)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o4kei"]
+size = Vector3(0.60539985, 0.16100001, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c1iut"]
+size = Vector3(0.27769086, 0.37897265, 0.1415)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j5ta6"]
+size = Vector3(0.27769086, 0.37897265, 0.1415)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ts0be"]
+size = Vector3(0.0778, 0.292, 0.07584939)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jqdrp"]
+size = Vector3(0.078, 0.11, 0.07604438)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tmpm1"]
+size = Vector3(0.078, 0.11, 0.07604438)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vyxyv"]
+size = Vector3(0.078, 0.0794, 0.078)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qtgl6"]
+size = Vector3(0.078, 0.0794, 0.078)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e3adh"]
+size = Vector3(0.1707585, 0.054452877, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q1p3i"]
+size = Vector3(0.2055259, 0.05, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d7vn3"]
+size = Vector3(0.2055259, 0.05, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n8its"]
+size = Vector3(0.12151392, 0.05, 0.075)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ks1xm"]
+size = Vector3(0.12, 0.05, 0.07321408)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j6vh5"]
+size = Vector3(0.059, 0.05, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0axs6"]
+size = Vector3(0.059, 0.05, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fncpa"]
+size = Vector3(0.0665, 0.15683712, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_32lfn"]
+size = Vector3(0.121, 0.066, 0.06571436)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1qrqt"]
+size = Vector3(0.064, 0.05, 0.063027695)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_knrjn"]
+size = Vector3(0.064, 0.05, 0.063027695)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6ykhh"]
+size = Vector3(0.077, 0.242, 0.077)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e4laf"]
+size = Vector3(0.062, 0.224, 0.060445532)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rmbbd"]
+size = Vector3(0.05, 0.061, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mqb64"]
+size = Vector3(0.0568, 0.089, 0.05226089)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7akrm"]
+size = Vector3(0.050499998, 0.056, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y8hiv"]
+resource_name = "ambar"
+shading_mode = 0
+albedo_color = Color(0.81960785, 0.56078434, 0.2901961, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_q74ce"]
+material = SubResource("StandardMaterial3D_y8hiv")
+radius = 0.007
+height = 0.034
+radial_segments = 8
+rings = 4
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p81xv"]
+size = Vector3(0.0778, 0.292, 0.07584939)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oqmoj"]
+size = Vector3(0.05, 0.061, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mfvnp"]
+size = Vector3(0.062, 0.224, 0.060445532)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oii0y"]
+size = Vector3(0.0882, 0.06048, 0.084)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cswsh"]
+size = Vector3(0.12, 0.05, 0.07321408)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gftp0"]
+size = Vector3(0.072, 0.135, 0.070906155)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sayl8"]
+size = Vector3(0.064, 0.05, 0.063027695)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kr0c8"]
+size = Vector3(0.077, 0.242, 0.077)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sq0jb"]
+size = Vector3(0.077, 0.21, 0.07506945)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y1qeu"]
+size = Vector3(0.121, 0.066, 0.06571436)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b3c14"]
+size = Vector3(0.059, 0.05, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oek30"]
+size = Vector3(0.2055259, 0.05, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fx3tt"]
+size = Vector3(0.078, 0.0794, 0.078)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kj7fs"]
+size = Vector3(0.151, 0.065, 0.089)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ukck1"]
+size = Vector3(0.122, 0.052646108, 0.123500004)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w4psx"]
+size = Vector3(0.05, 0.05, 0.075)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eeufv"]
+size = Vector3(0.11458145, 0.133, 0.090602316)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_luow4"]
+resource_name = "ambar"
+shading_mode = 0
+albedo_color = Color(0.81960785, 0.56078434, 0.2901961, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_mr0ss"]
+material = SubResource("StandardMaterial3D_luow4")
+radius = 0.007
+height = 0.034
+radial_segments = 8
+rings = 4
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a5yjl"]
+size = Vector3(0.078, 0.11, 0.07604438)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4w3di"]
+size = Vector3(0.085, 0.05, 0.055)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2dndu"]
+size = Vector3(0.11, 0.05, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1x4ld"]
+size = Vector3(0.073, 0.052, 0.055)
+
+[node name="Things" type="Node3D" unique_id=1475738896]
+
+[node name="Sandwich" type="StaticBody3D" parent="." unique_id=1160021766]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, 2.92, 0.89, 2.98)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "sanduíche"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0, 0.024, 0)
+bites = 5
+nourish = 0.18
+
+[node name="sandwich2" type="Node3D" parent="Sandwich" unique_id=585270692 instance=ExtResource("2_f6urk")]
+
+[node name="Shape" type="CollisionShape3D" parent="Sandwich" unique_id=277807366]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_bkamd")
+
+[node name="MilkBottle" type="StaticBody3D" parent="." unique_id=767593952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.03, 0.89, 2.66)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "garrafa de leite"
+tags = PackedStringArray("portable", "holds_liquid")
+reach_at = Vector3(0, 0.105, 0)
+nourish = 0.1
+sips = 4
+full = true
+drink = "garrafa de leite"
+
+[node name="milk_bottle2" type="Node3D" parent="MilkBottle" unique_id=144849613 instance=ExtResource("3_orfo0")]
+
+[node name="Shape" type="CollisionShape3D" parent="MilkBottle" unique_id=1330532421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.105, 0)
+shape = SubResource("BoxShape3D_a0avv")
+
+[node name="Banana" type="StaticBody3D" parent="." unique_id=2137445396]
+transform = Transform3D(0.6967067, 0, 0.7173561, 0, 1, 0, -0.7173561, 0, 0.6967067, 2.72, 0.8905236, 3)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "banana"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0.0036017373, 0.026702808, 0.000940796)
+
+[node name="banana2" type="Node3D" parent="Banana" unique_id=1211299596 instance=ExtResource("4_8w21y")]
+
+[node name="Shape" type="CollisionShape3D" parent="Banana" unique_id=579775179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0036017373, 0.026702808, 0.000940796)
+shape = SubResource("BoxShape3D_denda")
+
+[node name="Binoculars" type="StaticBody3D" parent="." unique_id=385843060]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, 6.4, 0.49632305, 3.45)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "binóculo"
+tags = PackedStringArray("portable", "zooms")
+reach_at = Vector3(0, 0.030000001, -0.0017499998)
+
+[node name="binoculars2" type="Node3D" parent="Binoculars" unique_id=17051977 instance=ExtResource("5_ak54g")]
+
+[node name="Shape" type="CollisionShape3D" parent="Binoculars" unique_id=1346212138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.030000001, -0.0017499998)
+shape = SubResource("BoxShape3D_iyx6c")
+
+[node name="MusicBox" type="StaticBody3D" parent="." unique_id=1017197758]
+transform = Transform3D(0.9553365, 0, -0.29552022, 0, 1, 0, 0.29552022, 0, 0.9553365, 6.9, 0.5, 3.7)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "caixa de música"
+tags = PackedStringArray("portable", "plays_music")
+reach_at = Vector3(0.013499998, 0.0325, 0)
+
+[node name="music_box2" type="Node3D" parent="MusicBox" unique_id=1395589407 instance=ExtResource("6_yqpgg")]
+
+[node name="Shape" type="CollisionShape3D" parent="MusicBox" unique_id=1586699578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.013499998, 0.0325, 0)
+shape = SubResource("BoxShape3D_4hcbx")
+
+[node name="Bandage" type="StaticBody3D" parent="." unique_id=316660046]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, 6.42, 0.5, 3.75)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "atadura"
+tags = PackedStringArray("portable", "heals")
+reach_at = Vector3(0.010499999, 0.026, 0)
+sips = 3
+
+[node name="bandage2" type="Node3D" parent="Bandage" unique_id=2122592087 instance=ExtResource("7_mmmvi")]
+
+[node name="Shape" type="CollisionShape3D" parent="Bandage" unique_id=1167563152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010499999, 0.026, 0)
+shape = SubResource("BoxShape3D_0j4tv")
+
+[node name="Whistle" type="StaticBody3D" parent="." unique_id=1728182634]
+transform = Transform3D(0.8253356, 0, 0.5646425, 0, 1, 0, -0.5646425, 0, 0.8253356, 6.85, 0.49969915, 3.45)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "apito"
+tags = PackedStringArray("portable", "blows", "metal")
+reach_at = Vector3(0.00882162, 0.014633039, 0)
+
+[node name="whistle2" type="Node3D" parent="Whistle" unique_id=2144483284 instance=ExtResource("8_mvqw5")]
+
+[node name="Shape" type="CollisionShape3D" parent="Whistle" unique_id=1274375279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00882162, 0.025300866, 0)
+shape = SubResource("BoxShape3D_qoljc")
+
+[node name="Chalk" type="StaticBody3D" parent="." unique_id=1703027195]
+transform = Transform3D(0.87758255, 0, 0.47942555, 0, 1, 0, -0.47942555, 0, 0.87758255, 6.62, 0.5, 3.2)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "giz"
+tags = PackedStringArray("portable", "marks")
+reach_at = Vector3(0, 0.006, 0)
+
+[node name="chalk2" type="Node3D" parent="Chalk" unique_id=734519338 instance=ExtResource("9_fww4m")]
+
+[node name="Shape" type="CollisionShape3D" parent="Chalk" unique_id=66063974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_h4k6p")
+
+[node name="Candle" type="StaticBody3D" parent="." unique_id=1994869482]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62, 0.9, 0.2)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "vela"
+tags = PackedStringArray("portable", "emits_light")
+reach_at = Vector3(0.011290725, 0.0665, 0)
+
+[node name="candle2" type="Node3D" parent="Candle" unique_id=1927656369 instance=ExtResource("10_sshe8")]
+
+[node name="Shape" type="CollisionShape3D" parent="Candle" unique_id=1067277130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.011290725, 0.0665, 0)
+shape = SubResource("BoxShape3D_v12iy")
+
+[node name="Light" type="OmniLight3D" parent="Candle" unique_id=1562340588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.153, 0)
+visible = false
+light_color = Color(0.8784314, 0.6039216, 0.3137255, 1)
+light_energy = 0.9
+omni_range = 4.0
+
+[node name="Flame" type="MeshInstance3D" parent="Candle/Light" unique_id=369770937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.006, 0)
+mesh = SubResource("SphereMesh_b8klg")
+
+[node name="Soap" type="StaticBody3D" parent="." unique_id=76084601]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, 1.08, 0.9, 0.2)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "sabonete"
+tags = PackedStringArray("portable", "cleans")
+reach_at = Vector3(0, 0.013, 0)
+
+[node name="soap2" type="Node3D" parent="Soap" unique_id=400142819 instance=ExtResource("11_we3i6")]
+
+[node name="Shape" type="CollisionShape3D" parent="Soap" unique_id=1730291441]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_22bic")
+
+[node name="Newspaper" type="StaticBody3D" parent="." unique_id=155544600]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, 3.7, 0.89, 2.62)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "jornal"
+tags = PackedStringArray("portable", "news")
+reach_at = Vector3(0, 0.0084, 0)
+
+[node name="newspaper2" type="Node3D" parent="Newspaper" unique_id=433761624 instance=ExtResource("12_8w21y")]
+
+[node name="Shape" type="CollisionShape3D" parent="Newspaper" unique_id=1087472896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_dy6pq")
+
+[node name="Revolver" type="StaticBody3D" parent="." unique_id=1527059164]
+transform = Transform3D(-2.7171435e-08, -0.62161, 0.7833269, 1, -4.371139e-08, 0, 3.424031e-08, 0.7833269, 0.62161, 6.85, 0.5205, 3.1)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "revólver"
+tags = PackedStringArray("portable", "shoots", "metal")
+reach_at = Vector3(0, 0.031921413, -0.06689819)
+sips = 6
+mass = 0.9
+
+[node name="revolver2" type="Node3D" parent="Revolver" unique_id=298063337 instance=ExtResource("13_ak54g")]
+
+[node name="Shape" type="CollisionShape3D" parent="Revolver" unique_id=425013144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.031921413, -0.06689819)
+shape = SubResource("BoxShape3D_n2saq")
+
+[node name="Cartridges" type="StaticBody3D" parent="." unique_id=674129759]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, 6.45, 0.5, 2.95)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "caixa de cartuchos"
+tags = PackedStringArray("portable", "ammo")
+reach_at = Vector3(0, 0.024, 0)
+sips = 24
+mass = 0.4
+
+[node name="cartridges2" type="Node3D" parent="Cartridges" unique_id=1734901984 instance=ExtResource("14_yqpgg")]
+
+[node name="Shape" type="CollisionShape3D" parent="Cartridges" unique_id=1242789692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_e62gw")
+
+[node name="Newspaper2" type="StaticBody3D" parent="." unique_id=727883908]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, -9.3, 0.46000004, 16.2)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "jornal"
+tags = PackedStringArray("portable", "news")
+reach_at = Vector3(0, 0.0084, 0)
+
+[node name="newspaper2" type="Node3D" parent="Newspaper2" unique_id=102099511 instance=ExtResource("12_8w21y")]
+
+[node name="Shape" type="CollisionShape3D" parent="Newspaper2" unique_id=1289154831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_xtex8")
+
+[node name="Cigarettes" type="StaticBody3D" parent="." unique_id=1247812714]
+transform = Transform3D(0.87758255, 0, 0.47942555, 0, 1, 0, -0.47942555, 0, 0.87758255, 3.12, 0.89, 2.64)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "maço de cigarros"
+tags = PackedStringArray("portable", "smokes")
+reach_at = Vector3(0, 0.0445, -0.014330447)
+sips = 8
+mass = 0.03
+
+[node name="cigarettes2" type="Node3D" parent="Cigarettes" unique_id=535854959 instance=ExtResource("15_mvqw5")]
+
+[node name="Shape" type="CollisionShape3D" parent="Cigarettes" unique_id=1279674812]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0445, -0.014330447)
+shape = SubResource("BoxShape3D_t6lfs")
+
+[node name="Lighter" type="StaticBody3D" parent="." unique_id=2026110912]
+transform = Transform3D(0.7648422, 0.64421767, -2.8159649e-08, 0, -4.371139e-08, -1, -0.64421767, 0.7648422, -3.3432315e-08, 3.22, 0.89599997, 2.72)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "isqueiro"
+tags = PackedStringArray("portable", "lights", "metal")
+reach_at = Vector3(0.00725, 0.028, 0)
+mass = 0.05
+
+[node name="lighter2" type="Node3D" parent="Lighter" unique_id=718315306 instance=ExtResource("16_sshe8")]
+
+[node name="Shape" type="CollisionShape3D" parent="Lighter" unique_id=150709027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00725, 0.028, 0)
+shape = SubResource("BoxShape3D_a2iy3")
+
+[node name="Light" type="OmniLight3D" parent="Lighter" unique_id=988406910]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.076000005, 0)
+visible = false
+light_color = Color(0.8784314, 0.6039216, 0.3137255, 1)
+light_energy = 0.9
+omni_range = 4.0
+
+[node name="Flame" type="MeshInstance3D" parent="Lighter/Light" unique_id=1986842631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.006, 0)
+mesh = SubResource("SphereMesh_0qqo5")
+
+[node name="Alcohol" type="StaticBody3D" parent="." unique_id=1457474769]
+transform = Transform3D(0.9800666, 0.19866933, -8.684112e-09, 0, -4.371139e-08, -1, -0.19866933, 0.9800666, -4.284007e-08, 3.36, 0.9247074, 2.58)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "garrafa de álcool"
+tags = PackedStringArray("portable", "fuel")
+reach_at = Vector3(0, 0.108, 0)
+sips = 5
+full = true
+drink = "garrafa de álcool"
+
+[node name="alcohol2" type="Node3D" parent="Alcohol" unique_id=706940920 instance=ExtResource("17_bkamd")]
+
+[node name="Shape" type="CollisionShape3D" parent="Alcohol" unique_id=1858063212]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.108, 0)
+shape = SubResource("BoxShape3D_0a6uh")
+
+[node name="Axe" type="StaticBody3D" parent="." unique_id=141079503]
+transform = Transform3D(0.0707372, 0.997495, -4.360189e-08, 0, -4.371139e-08, -1, -0.997495, 0.0707372, -3.092021e-09, -6.4, 0.015000024, 6.95)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "machado"
+tags = PackedStringArray("portable", "cuts", "chops", "metal")
+reach_at = Vector3(-0.17230007, -0.046499997, 0)
+mass = 1.9
+
+[node name="axe2" type="Node3D" parent="Axe" unique_id=821205148 instance=ExtResource("18_a0avv")]
+
+[node name="Shape" type="CollisionShape3D" parent="Axe" unique_id=1303984134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17230007, -0.046499997, 0)
+shape = SubResource("BoxShape3D_o4kei")
+
+[node name="GasCan" type="StaticBody3D" parent="." unique_id=822460447]
+transform = Transform3D(0.87758255, 0.47942555, -2.0956357e-08, 0, -4.371139e-08, -1, -0.47942555, 0.87758255, -3.836035e-08, 38, 0.070750006, 16.6)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "galão de gasolina"
+tags = PackedStringArray("portable", "fuel", "handle", "metal")
+reach_at = Vector3(0.018845432, 0.18948632, 0)
+sips = 9
+full = true
+drink = "galão de gasolina"
+mass = 3.2
+
+[node name="gas_can2" type="Node3D" parent="GasCan" unique_id=341137623 instance=ExtResource("19_denda")]
+
+[node name="Shape" type="CollisionShape3D" parent="GasCan" unique_id=1927475799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018845432, 0.18948632, 0)
+shape = SubResource("BoxShape3D_c1iut")
+
+[node name="GasCan2" type="StaticBody3D" parent="." unique_id=991197368]
+transform = Transform3D(0.9553365, 0.29552022, -1.29175985e-08, 0, -4.371139e-08, -1, -0.29552022, 0.9553365, -4.1759087e-08, 22.9, 0.07475, 3.5)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "galão de gasolina"
+tags = PackedStringArray("portable", "fuel", "handle", "metal")
+reach_at = Vector3(0.018845432, 0.18948632, 0)
+sips = 9
+full = true
+drink = "galão de gasolina"
+mass = 3.2
+
+[node name="gas_can2" type="Node3D" parent="GasCan2" unique_id=6806444 instance=ExtResource("19_denda")]
+
+[node name="Shape" type="CollisionShape3D" parent="GasCan2" unique_id=2000239393]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018845432, 0.18948632, 0)
+shape = SubResource("BoxShape3D_j5ta6")
+
+[node name="Liquor" type="StaticBody3D" parent="." unique_id=1336581420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.72, 0.89, 2.62)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "garrafa de cachaça"
+tags = PackedStringArray("portable", "holds_liquid", "alcohol")
+reach_at = Vector3(0, 0.146, 0)
+nourish = 0.0
+sips = 7
+full = true
+drink = "garrafa de cachaça"
+
+[node name="liquor2" type="Node3D" parent="Liquor" unique_id=955865310 instance=ExtResource("16_fww4m")]
+
+[node name="Shape" type="CollisionShape3D" parent="Liquor" unique_id=657177386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.146, 0)
+shape = SubResource("BoxShape3D_ts0be")
+
+[node name="Pear" type="StaticBody3D" parent="." unique_id=1356645417]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.95, 0.83, 13.42)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "pera"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0, 0.055, 0)
+nourish = 0.1
+
+[node name="pear2" type="Node3D" parent="Pear" unique_id=639687270 instance=ExtResource("12_bkamd")]
+
+[node name="Shape" type="CollisionShape3D" parent="Pear" unique_id=604939174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.055, 0)
+shape = SubResource("BoxShape3D_jqdrp")
+
+[node name="Pear2" type="StaticBody3D" parent="." unique_id=962107786]
+transform = Transform3D(0.5403023, 0, 0.84147096, 0, 1, 0, -0.84147096, 0, 0.5403023, 24.06, 0.83, 13.4)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "pera"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0, 0.055, 0)
+nourish = 0.1
+
+[node name="pear2" type="Node3D" parent="Pear2" unique_id=513300159 instance=ExtResource("12_bkamd")]
+
+[node name="Shape" type="CollisionShape3D" parent="Pear2" unique_id=1592351201]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.055, 0)
+shape = SubResource("BoxShape3D_tmpm1")
+
+[node name="Orange" type="StaticBody3D" parent="." unique_id=1029462172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.18, 0.831, 13.72)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "laranja"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0, 0.038700003, 0)
+nourish = 0.1
+
+[node name="orange2" type="Node3D" parent="Orange" unique_id=2146135052 instance=ExtResource("13_a0avv")]
+
+[node name="Shape" type="CollisionShape3D" parent="Orange" unique_id=1715952560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.038700003, 0)
+shape = SubResource("BoxShape3D_vyxyv")
+
+[node name="Orange2" type="StaticBody3D" parent="." unique_id=1929055137]
+transform = Transform3D(0.16996716, 0, 0.98544973, 0, 1, 0, -0.98544973, 0, 0.16996716, 24.18, 0.831, 13.58)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "laranja"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0, 0.038700003, 0)
+nourish = 0.1
+
+[node name="orange2" type="Node3D" parent="Orange2" unique_id=485298392 instance=ExtResource("13_a0avv")]
+
+[node name="Shape" type="CollisionShape3D" parent="Orange2" unique_id=2059372107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.038700003, 0)
+shape = SubResource("BoxShape3D_qtgl6")
+
+[node name="Banana2" type="StaticBody3D" parent="." unique_id=611185517]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, 24.62, 0.8305236, 13.76)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "banana"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0.0036017373, 0.026702808, 0.000940796)
+
+[node name="banana2" type="Node3D" parent="Banana2" unique_id=1380749570 instance=ExtResource("4_8w21y")]
+
+[node name="Shape" type="CollisionShape3D" parent="Banana2" unique_id=1258491223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0036017373, 0.026702808, 0.000940796)
+shape = SubResource("BoxShape3D_e3adh")
+
+[node name="Carrot" type="StaticBody3D" parent="." unique_id=850152338]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, 24.72, 0.8290211, 13.68)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "cenoura"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0.022762954, 0.024132881, 0.00033422)
+nourish = 0.08
+
+[node name="carrot2" type="Node3D" parent="Carrot" unique_id=1280622065 instance=ExtResource("14_denda")]
+
+[node name="Shape" type="CollisionShape3D" parent="Carrot" unique_id=868777561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.022762954, 0.02597887, 0.00033422)
+shape = SubResource("BoxShape3D_q1p3i")
+
+[node name="Carrot2" type="StaticBody3D" parent="." unique_id=133237006]
+transform = Transform3D(0.87758255, 0, 0.47942555, 0, 1, 0, -0.47942555, 0, 0.87758255, 24.74, 0.8290211, 13.62)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "cenoura"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0.022762954, 0.024132881, 0.00033422)
+nourish = 0.08
+
+[node name="carrot2" type="Node3D" parent="Carrot2" unique_id=1282005850 instance=ExtResource("14_denda")]
+
+[node name="Shape" type="CollisionShape3D" parent="Carrot2" unique_id=549870108]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.022762954, 0.02597887, 0.00033422)
+shape = SubResource("BoxShape3D_d7vn3")
+
+[node name="Grapes" type="StaticBody3D" parent="." unique_id=328466663]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.95, 0.82949996, 13.86)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "cacho de uvas"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0.0022569597, 0.024999999, 0)
+bites = 6
+nourish = 0.05
+
+[node name="grapes2" type="Node3D" parent="Grapes" unique_id=628914161 instance=ExtResource("15_iyx6c")]
+
+[node name="Shape" type="CollisionShape3D" parent="Grapes" unique_id=1885533928]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0022569597, 0.0255, 0)
+shape = SubResource("BoxShape3D_n8its")
+
+[node name="Cheese" type="StaticBody3D" parent="." unique_id=1735456440]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, 25.12, 0.83, 13.4)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "queijo"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0, 0.0225, 0)
+nourish = 0.15
+
+[node name="cheese2" type="Node3D" parent="Cheese" unique_id=717276473 instance=ExtResource("16_4hcbx")]
+
+[node name="Shape" type="CollisionShape3D" parent="Cheese" unique_id=503558702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_ks1xm")
+
+[node name="Egg" type="StaticBody3D" parent="." unique_id=124275650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.28, 0.8305, 13.4)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "ovo cozido"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(-0.00049999915, 0.021000002, 0)
+bites = 2
+nourish = 0.18
+
+[node name="egg2" type="Node3D" parent="Egg" unique_id=1527228508 instance=ExtResource("17_0j4tv")]
+
+[node name="Shape" type="CollisionShape3D" parent="Egg" unique_id=673425473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00049999915, 0.024500001, 0)
+shape = SubResource("BoxShape3D_j6vh5")
+
+[node name="Egg2" type="StaticBody3D" parent="." unique_id=1926743301]
+transform = Transform3D(0.5403023, 0, 0.84147096, 0, 1, 0, -0.84147096, 0, 0.5403023, 25.34, 0.8305, 13.42)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "ovo cozido"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(-0.00049999915, 0.021000002, 0)
+bites = 2
+nourish = 0.18
+
+[node name="egg2" type="Node3D" parent="Egg2" unique_id=1106823285 instance=ExtResource("17_0j4tv")]
+
+[node name="Shape" type="CollisionShape3D" parent="Egg2" unique_id=1901722861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00049999915, 0.024500001, 0)
+shape = SubResource("BoxShape3D_0axs6")
+
+[node name="JuiceBox" type="StaticBody3D" parent="." unique_id=500992447]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, 24.95, 0.83, 13.44)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "caixinha de suco"
+tags = PackedStringArray("portable", "holds_liquid")
+reach_at = Vector3(0, 0.07841856, 0)
+nourish = 0.08
+sips = 3
+full = true
+drink = "caixinha de suco"
+
+[node name="juice_box2" type="Node3D" parent="JuiceBox" unique_id=966041803 instance=ExtResource("18_qoljc")]
+
+[node name="Shape" type="CollisionShape3D" parent="JuiceBox" unique_id=1788363464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07841856, 0)
+shape = SubResource("BoxShape3D_fncpa")
+
+[node name="CakeSlice" type="StaticBody3D" parent="." unique_id=589451816]
+transform = Transform3D(0.7648422, 0, 0.64421767, 0, 1, 0, -0.64421767, 0, 0.7648422, 15, 0.73, 13.42)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "fatia de bolo"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0.000500001, 0.033, 0)
+nourish = 0.16
+
+[node name="cake_slice2" type="Node3D" parent="CakeSlice" unique_id=116013886 instance=ExtResource("19_h4k6p")]
+
+[node name="Shape" type="CollisionShape3D" parent="CakeSlice" unique_id=621499985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000500001, 0.033, 0)
+shape = SubResource("BoxShape3D_32lfn")
+
+[node name="Biscuit" type="StaticBody3D" parent="." unique_id=1385911796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.1, 0.73, 13.4)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "biscoito"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0, 0.006, 0)
+bites = 2
+nourish = 0.08
+
+[node name="biscuit2" type="Node3D" parent="Biscuit" unique_id=551898572 instance=ExtResource("20_v12iy")]
+
+[node name="Shape" type="CollisionShape3D" parent="Biscuit" unique_id=1988536559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_1qrqt")
+
+[node name="Biscuit2" type="StaticBody3D" parent="." unique_id=274175173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.2, 0.73, 13.4)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "biscoito"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0, 0.006, 0)
+bites = 2
+nourish = 0.08
+
+[node name="biscuit2" type="Node3D" parent="Biscuit2" unique_id=2089369845 instance=ExtResource("20_v12iy")]
+
+[node name="Shape" type="CollisionShape3D" parent="Biscuit2" unique_id=639729929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_knrjn")
+
+[node name="Thermos" type="StaticBody3D" parent="." unique_id=682714977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.2, 0.73, 13.78)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "garrafa térmica"
+tags = PackedStringArray("portable", "holds_liquid")
+reach_at = Vector3(0, 0.121, 0)
+nourish = 0.04
+sips = 5
+full = true
+drink = "garrafa térmica"
+
+[node name="thermos2" type="Node3D" parent="Thermos" unique_id=1282461985 instance=ExtResource("21_buvny")]
+
+[node name="Shape" type="CollisionShape3D" parent="Thermos" unique_id=684405945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.121, 0)
+shape = SubResource("BoxShape3D_6ykhh")
+
+[node name="Beer" type="StaticBody3D" parent="." unique_id=989581150]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 6.05, 0.75, 18.45)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "garrafa de cerveja"
+tags = PackedStringArray("portable", "holds_liquid", "alcohol")
+reach_at = Vector3(0, 0.112, 0)
+nourish = 0.03
+sips = 4
+full = true
+drink = "garrafa de cerveja"
+
+[node name="beer2" type="Node3D" parent="Beer" unique_id=1655952857 instance=ExtResource("27_sshe8")]
+
+[node name="Shape" type="CollisionShape3D" parent="Beer" unique_id=354179389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.112, 0)
+shape = SubResource("BoxShape3D_e4laf")
+
+[node name="Powder" type="StaticBody3D" parent="." unique_id=767878580]
+transform = Transform3D(-0.95533645, 0, -0.2955203, 0, 1, 0, 0.2955203, 0, -0.95533645, -2.0999994, 0.88, 23.66)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "frasco de cocaína"
+tags = PackedStringArray("portable", "snorts")
+reach_at = Vector3(0, 0.0305, 0)
+sips = 4
+mass = 0.03
+
+[node name="powder2" type="Node3D" parent="Powder" unique_id=1999144993 instance=ExtResource("28_we3i6")]
+
+[node name="Shape" type="CollisionShape3D" parent="Powder" unique_id=586615368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0305, 0)
+shape = SubResource("BoxShape3D_rmbbd")
+
+[node name="Cigarettes2" type="StaticBody3D" parent="." unique_id=651963073]
+transform = Transform3D(-0.98006654, 0, -0.19866952, 0, 1, 0, 0.19866952, 0, -0.98006654, 20.300001, 0.88, 23.66)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "maço de cigarros"
+tags = PackedStringArray("portable", "smokes")
+reach_at = Vector3(0, 0.0445, -0.014330447)
+sips = 8
+mass = 0.03
+
+[node name="cigarettes2" type="Node3D" parent="Cigarettes2" unique_id=362810816 instance=ExtResource("15_mvqw5")]
+
+[node name="Shape" type="CollisionShape3D" parent="Cigarettes2" unique_id=1640185700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0445, -0.014330447)
+shape = SubResource("BoxShape3D_mqb64")
+
+[node name="Lighter2" type="StaticBody3D" parent="." unique_id=652467533]
+transform = Transform3D(-0.62160975, -0.78332704, 3.4240312e-08, 0, -4.371139e-08, -1, 0.78332704, -0.62160975, 2.7171424e-08, 20.18, 0.886, 23.62)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "isqueiro"
+tags = PackedStringArray("portable", "lights", "metal")
+reach_at = Vector3(0.00725, 0.028, 0)
+mass = 0.05
+
+[node name="lighter2" type="Node3D" parent="Lighter2" unique_id=276757687 instance=ExtResource("16_sshe8")]
+
+[node name="Shape" type="CollisionShape3D" parent="Lighter2" unique_id=563418647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00725, 0.028, 0)
+shape = SubResource("BoxShape3D_7akrm")
+
+[node name="Light" type="OmniLight3D" parent="Lighter2" unique_id=322671763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.076000005, 0)
+visible = false
+light_color = Color(0.8784314, 0.6039216, 0.3137255, 1)
+light_energy = 0.9
+omni_range = 4.0
+
+[node name="Flame" type="MeshInstance3D" parent="Lighter2/Light" unique_id=478750198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.006, 0)
+mesh = SubResource("SphereMesh_q74ce")
+
+[node name="Liquor2" type="StaticBody3D" parent="." unique_id=563817403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.2, 0.89, 5)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "garrafa de cachaça"
+tags = PackedStringArray("portable", "holds_liquid", "alcohol")
+reach_at = Vector3(0, 0.146, 0)
+nourish = 0.0
+sips = 7
+full = true
+drink = "garrafa de cachaça"
+
+[node name="liquor2" type="Node3D" parent="Liquor2" unique_id=1711645864 instance=ExtResource("16_fww4m")]
+
+[node name="Shape" type="CollisionShape3D" parent="Liquor2" unique_id=1880425593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.146, 0)
+shape = SubResource("BoxShape3D_p81xv")
+
+[node name="Powder2" type="StaticBody3D" parent="." unique_id=322260353]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, 18, 0.73, 13.72)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "frasco de cocaína"
+tags = PackedStringArray("portable", "snorts")
+reach_at = Vector3(0, 0.0305, 0)
+sips = 4
+mass = 0.03
+
+[node name="powder2" type="Node3D" parent="Powder2" unique_id=1300512379 instance=ExtResource("28_we3i6")]
+
+[node name="Shape" type="CollisionShape3D" parent="Powder2" unique_id=2128320250]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0305, 0)
+shape = SubResource("BoxShape3D_oqmoj")
+
+[node name="Beer2" type="StaticBody3D" parent="." unique_id=636174528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.15, 0.73, 13.7)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "garrafa de cerveja"
+tags = PackedStringArray("portable", "holds_liquid", "alcohol")
+reach_at = Vector3(0, 0.112, 0)
+nourish = 0.03
+sips = 4
+full = true
+drink = "garrafa de cerveja"
+
+[node name="beer2" type="Node3D" parent="Beer2" unique_id=836384699 instance=ExtResource("27_sshe8")]
+
+[node name="Shape" type="CollisionShape3D" parent="Beer2" unique_id=353580221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.112, 0)
+shape = SubResource("BoxShape3D_mfvnp")
+
+[node name="Bun" type="StaticBody3D" parent="." unique_id=694271628]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 7, 0.75424, 18.4)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "pãozinho"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0, 0.025999999, 0)
+bites = 3
+
+[node name="bun2" type="Node3D" parent="Bun" unique_id=214969667 instance=ExtResource("22_b8klg")]
+
+[node name="Shape" type="CollisionShape3D" parent="Bun" unique_id=51753439]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025999999, 0)
+shape = SubResource("BoxShape3D_oii0y")
+
+[node name="Cheese2" type="StaticBody3D" parent="." unique_id=2122902714]
+transform = Transform3D(-0.54030216, 0, -0.8414711, 0, 1, 0, 0.8414711, 0, -0.54030216, 5.65, 0.75, 18.4)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "queijo"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0, 0.0225, 0)
+nourish = 0.15
+
+[node name="cheese2" type="Node3D" parent="Cheese2" unique_id=539867144 instance=ExtResource("16_4hcbx")]
+
+[node name="Shape" type="CollisionShape3D" parent="Cheese2" unique_id=606973175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_cswsh")
+
+[node name="HandBell" type="StaticBody3D" parent="." unique_id=580456381]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 6.4, 0.75, 18.4)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "sino"
+tags = PackedStringArray("portable", "rings", "metal")
+reach_at = Vector3(0, 0.0675, 0)
+
+[node name="hand_bell2" type="Node3D" parent="HandBell" unique_id=1825936415 instance=ExtResource("23_22bic")]
+
+[node name="Shape" type="CollisionShape3D" parent="HandBell" unique_id=1615234350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0675, 0)
+shape = SubResource("BoxShape3D_gftp0")
+
+[node name="Biscuit3" type="StaticBody3D" parent="." unique_id=924491032]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -0.6499996, 0.88, 20.6)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "biscoito"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0, 0.006, 0)
+bites = 2
+nourish = 0.08
+
+[node name="biscuit2" type="Node3D" parent="Biscuit3" unique_id=106858753 instance=ExtResource("20_v12iy")]
+
+[node name="Shape" type="CollisionShape3D" parent="Biscuit3" unique_id=1430652054]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_sayl8")
+
+[node name="Thermos2" type="StaticBody3D" parent="." unique_id=390629692]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0.55000013, 0.88, 20.85)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "garrafa térmica"
+tags = PackedStringArray("portable", "holds_liquid")
+reach_at = Vector3(0, 0.121, 0)
+nourish = 0.04
+sips = 5
+full = true
+drink = "garrafa térmica"
+
+[node name="thermos2" type="Node3D" parent="Thermos2" unique_id=174344201 instance=ExtResource("21_buvny")]
+
+[node name="Shape" type="CollisionShape3D" parent="Thermos2" unique_id=1083420276]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.121, 0)
+shape = SubResource("BoxShape3D_kr0c8")
+
+[node name="MilkBottle2" type="StaticBody3D" parent="." unique_id=1061243163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.05, 0.865, 4.88)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "garrafa de leite"
+tags = PackedStringArray("portable", "holds_liquid")
+reach_at = Vector3(0, 0.105, 0)
+nourish = 0.1
+sips = 4
+full = true
+drink = "garrafa de leite"
+
+[node name="milk_bottle2" type="Node3D" parent="MilkBottle2" unique_id=1169377196 instance=ExtResource("3_orfo0")]
+
+[node name="Shape" type="CollisionShape3D" parent="MilkBottle2" unique_id=500805955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.105, 0)
+shape = SubResource("BoxShape3D_sq0jb")
+
+[node name="CakeSlice2" type="StaticBody3D" parent="." unique_id=1217164027]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, 25, 0.465, 4.58)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "fatia de bolo"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0.000500001, 0.033, 0)
+nourish = 0.16
+
+[node name="cake_slice2" type="Node3D" parent="CakeSlice2" unique_id=1961931459 instance=ExtResource("19_h4k6p")]
+
+[node name="Shape" type="CollisionShape3D" parent="CakeSlice2" unique_id=607110295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000500001, 0.033, 0)
+shape = SubResource("BoxShape3D_y1qeu")
+
+[node name="Egg3" type="StaticBody3D" parent="." unique_id=1474372258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.9, 1.2355, 4.6499996)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "ovo cozido"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(-0.00049999915, 0.021000002, 0)
+bites = 2
+nourish = 0.18
+
+[node name="egg2" type="Node3D" parent="Egg3" unique_id=795066490 instance=ExtResource("17_0j4tv")]
+
+[node name="Shape" type="CollisionShape3D" parent="Egg3" unique_id=756824725]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00049999915, 0.024500001, 0)
+shape = SubResource("BoxShape3D_b3c14")
+
+[node name="Carrot3" type="StaticBody3D" parent="." unique_id=1493948931]
+transform = Transform3D(0.9800666, 0, 0.19866933, 0, 1, 0, -0.19866933, 0, 0.9800666, 23.1, 0.9190211, 4.8999996)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "cenoura"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0.022762954, 0.024132881, 0.00033422)
+nourish = 0.08
+
+[node name="carrot2" type="Node3D" parent="Carrot3" unique_id=689829798 instance=ExtResource("14_denda")]
+
+[node name="Shape" type="CollisionShape3D" parent="Carrot3" unique_id=1333424005]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.022762954, 0.02597887, 0.00033422)
+shape = SubResource("BoxShape3D_oek30")
+
+[node name="Orange3" type="StaticBody3D" parent="." unique_id=400602532]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 22.55, 0.881, 20.85)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "laranja"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0, 0.038700003, 0)
+nourish = 0.1
+
+[node name="orange2" type="Node3D" parent="Orange3" unique_id=723745774 instance=ExtResource("13_a0avv")]
+
+[node name="Shape" type="CollisionShape3D" parent="Orange3" unique_id=296408238]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.038700003, 0)
+shape = SubResource("BoxShape3D_fx3tt")
+
+[node name="MusicBox2" type="StaticBody3D" parent="." unique_id=864361637]
+transform = Transform3D(-0.98006654, 0, -0.19866952, 0, 1, 0, 0.19866952, 0, -0.98006654, 22.900002, 0.715, 23.64)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "caixa de música"
+tags = PackedStringArray("portable", "plays_music")
+reach_at = Vector3(0.013499998, 0.0325, 0)
+
+[node name="music_box2" type="Node3D" parent="MusicBox2" unique_id=1412449083 instance=ExtResource("6_yqpgg")]
+
+[node name="Shape" type="CollisionShape3D" parent="MusicBox2" unique_id=1789940935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.013499998, 0.0325, 0)
+shape = SubResource("BoxShape3D_kj7fs")
+
+[node name="Binoculars2" type="StaticBody3D" parent="." unique_id=34981445]
+transform = Transform3D(0.9553365, 0, 0.29552022, 0, 1, 0, -0.29552022, 0, 0.9553365, 14.45, 0.88632303, 5.15)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "binóculo"
+tags = PackedStringArray("portable", "zooms")
+reach_at = Vector3(0, 0.030000001, -0.0017499998)
+
+[node name="binoculars2" type="Node3D" parent="Binoculars2" unique_id=1337566393 instance=ExtResource("5_ak54g")]
+
+[node name="Shape" type="CollisionShape3D" parent="Binoculars2" unique_id=1572148407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.030000001, -0.0017499998)
+shape = SubResource("BoxShape3D_ukck1")
+
+[node name="Chalk2" type="StaticBody3D" parent="." unique_id=582609668]
+transform = Transform3D(0.921061, 0, 0.38941833, 0, 1, 0, -0.38941833, 0, 0.921061, 14.95, 0.89, 5.05)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "giz"
+tags = PackedStringArray("portable", "marks")
+reach_at = Vector3(0, 0.006, 0)
+
+[node name="chalk2" type="Node3D" parent="Chalk2" unique_id=1148736245 instance=ExtResource("9_fww4m")]
+
+[node name="Shape" type="CollisionShape3D" parent="Chalk2" unique_id=1915042666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_w4psx")
+
+[node name="Candle2" type="StaticBody3D" parent="." unique_id=611506903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.9, 0.715, -0.53999996)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "vela"
+tags = PackedStringArray("portable", "emits_light")
+reach_at = Vector3(0.011290725, 0.0665, 0)
+
+[node name="candle2" type="Node3D" parent="Candle2" unique_id=2000653352 instance=ExtResource("10_sshe8")]
+
+[node name="Shape" type="CollisionShape3D" parent="Candle2" unique_id=1020692505]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.011290725, 0.0665, 0)
+shape = SubResource("BoxShape3D_eeufv")
+
+[node name="Light" type="OmniLight3D" parent="Candle2" unique_id=1295635337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.153, 0)
+visible = false
+light_color = Color(0.8784314, 0.6039216, 0.3137255, 1)
+light_energy = 0.9
+omni_range = 4.0
+
+[node name="Flame" type="MeshInstance3D" parent="Candle2/Light" unique_id=1260754882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.006, 0)
+mesh = SubResource("SphereMesh_mr0ss")
+
+[node name="Pear3" type="StaticBody3D" parent="." unique_id=2110651430]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -7.45, 0.88, 20.85)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "pera"
+tags = PackedStringArray("portable", "edible")
+reach_at = Vector3(0, 0.055, 0)
+nourish = 0.1
+
+[node name="pear2" type="Node3D" parent="Pear3" unique_id=179080480 instance=ExtResource("12_bkamd")]
+
+[node name="Shape" type="CollisionShape3D" parent="Pear3" unique_id=1193358416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.055, 0)
+shape = SubResource("BoxShape3D_a5yjl")
+
+[node name="Soap2" type="StaticBody3D" parent="." unique_id=1729966922]
+transform = Transform3D(-0.9210609, 0, -0.38941857, 0, 1, 0, 0.38941857, 0, -0.9210609, -9.699999, 0.88, 23.66)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "sabonete"
+tags = PackedStringArray("portable", "cleans")
+reach_at = Vector3(0, 0.013, 0)
+
+[node name="soap2" type="Node3D" parent="Soap2" unique_id=1527374050 instance=ExtResource("11_we3i6")]
+
+[node name="Shape" type="CollisionShape3D" parent="Soap2" unique_id=1228505372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_4w3di")
+
+[node name="Sponge" type="StaticBody3D" parent="." unique_id=1438454313]
+transform = Transform3D(-0.98006654, 0, -0.19866952, 0, 1, 0, 0.19866952, 0, -0.98006654, -10.119999, 0.88, 23.66)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "esponja"
+tags = PackedStringArray("portable", "cleans")
+reach_at = Vector3(0, 0.0195, 0)
+
+[node name="sponge2" type="Node3D" parent="Sponge" unique_id=1232704186 instance=ExtResource("24_dy6pq")]
+
+[node name="Shape" type="CollisionShape3D" parent="Sponge" unique_id=1984128952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
+shape = SubResource("BoxShape3D_2dndu")
+
+[node name="Bandage2" type="StaticBody3D" parent="." unique_id=312226419]
+transform = Transform3D(-0.98006654, 0, -0.19866952, 0, 1, 0, 0.19866952, 0, -0.98006654, -7.0999994, 0.715, 23.64)
+collision_layer = 2
+script = ExtResource("1_jebxe")
+item_name = "atadura"
+tags = PackedStringArray("portable", "heals")
+reach_at = Vector3(0.010499999, 0.026, 0)
+sips = 3
+
+[node name="bandage2" type="Node3D" parent="Bandage2" unique_id=413024292 instance=ExtResource("7_mmmvi")]
+
+[node name="Shape" type="CollisionShape3D" parent="Bandage2" unique_id=262919386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010499999, 0.026, 0)
+shape = SubResource("BoxShape3D_1x4ld")

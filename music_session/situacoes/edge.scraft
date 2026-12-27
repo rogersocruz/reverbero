@@ -1,0 +1,3632 @@
+{
+  "format_version": 1,
+  "name": "edge",
+  "sample_rate": 44100,
+  "bit_depth": "Int24",
+  "frame_rate": "Fps30",
+  "timecode_start": 0,
+  "tempo": {
+    "tempos": [
+      {
+        "tick": 0,
+        "bpm": 60.0
+      }
+    ],
+    "meters": [
+      {
+        "tick": 0,
+        "numerator": 4,
+        "denominator": 4
+      }
+    ]
+  },
+  "key_signatures": [],
+  "tracks": [
+    {
+      "id": 1,
+      "name": "Aria",
+      "kind": "Instrument",
+      "format": "Stereo",
+      "color": [
+        86,
+        132,
+        214
+      ],
+      "height": "Medium",
+      "playlists": [
+        {
+          "name": "Aria",
+          "clips": [
+            {
+              "id": 2,
+              "name": "Aria",
+              "start": 0,
+              "length": 4586400,
+              "content": {
+                "Midi": {
+                  "sequence": {
+                    "notes": [
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 0,
+                        "length": 2880
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 0,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 960,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 960,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 62,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 1920,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 81,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 1920,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 83,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 2640,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 2880,
+                        "length": 2880
+                      },
+                      {
+                        "pitch": 81,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 2880,
+                        "length": 425
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 3305,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 3360,
+                        "length": 425
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 3785,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 3840,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 3840,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 62,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 4800,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 5760,
+                        "length": 2880
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 5760,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 6720,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 6720,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 61,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 7680,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 8160,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 8400,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 8640,
+                        "length": 2400
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 8640,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 8760,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 8880,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 9120,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 9240,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 9360,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 9490,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 9600,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 62,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 9600,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 10560,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 48,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 11040,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 47,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 11520,
+                        "length": 2880
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 11520,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 12480,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 12480,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 13440,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 13440,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 77,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 14160,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 48,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 14400,
+                        "length": 2400
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 14400,
+                        "length": 425
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 14825,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 14880,
+                        "length": 425
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 15305,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 15360,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 15360,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 16320,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 16800,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 16800,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 17280,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 17280,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 17400,
+                        "length": 360
+                      },
+                      {
+                        "pitch": 48,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 17760,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 60,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 17760,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 81,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 17760,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 17880,
+                        "length": 360
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 18240,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 18240,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 18360,
+                        "length": 360
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 18720,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 18720,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 18840,
+                        "length": 250
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 18960,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 19090,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 19200,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 81,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 19200,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 19440,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 19680,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 19920,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 19920,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 43,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 20160,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 20160,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 20160,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 20280,
+                        "length": 360
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 20640,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 20640,
+                        "length": 370
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 21010,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 21120,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 21120,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 21600,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 22080,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 22800,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 23040,
+                        "length": 3840
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 23040,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 24000,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 24000,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 24960,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 73,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 24960,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 25680,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 25920,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 25920,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 73,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 26160,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 26400,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 26640,
+                        "length": 2160
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 26880,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 26880,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 27360,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 27840,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 28320,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 28800,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 28800,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 28800,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 28800,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 28800,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 29280,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 29760,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 29760,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 30240,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 30720,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 31200,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 62,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 31200,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 31200,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 31440,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 31680,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 61,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 31680,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 31680,
+                        "length": 425
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 32105,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 62,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 32160,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 32160,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 32640,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 73,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 32640,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 33120,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 33600,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 34080,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 34080,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 34560,
+                        "length": 2880
+                      },
+                      {
+                        "pitch": 81,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 34560,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 34800,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 35040,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 35280,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 35520,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 35520,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 36000,
+                        "length": 1080
+                      },
+                      {
+                        "pitch": 62,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 36480,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 37080,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 37200,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 37440,
+                        "length": 2880
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 37440,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 37680,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 37920,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 38160,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 38400,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 38400,
+                        "length": 425
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 38825,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 73,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 38880,
+                        "length": 1080
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 39360,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 39960,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 40080,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 40320,
+                        "length": 2880
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 40320,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 40320,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 73,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 40560,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 40800,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 41040,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 41280,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 41280,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 41760,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 42000,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 42240,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 73,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 42720,
+                        "length": 425
+                      },
+                      {
+                        "pitch": 73,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 43145,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 43200,
+                        "length": 2880
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 43200,
+                        "length": 600
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 43800,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 43920,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 73,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 44040,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 73,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 44050,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 44160,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 44160,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 44640,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 62,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 45120,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 62,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 46080,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 46080,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 46560,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 47040,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 47040,
+                        "length": 1200
+                      },
+                      {
+                        "pitch": 60,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 48000,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 48240,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 48360,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 48480,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 48600,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 48720,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 48905,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 48960,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 48960,
+                        "length": 425
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 49385,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 60,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 49440,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 49440,
+                        "length": 370
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 49810,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 62,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 49920,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 49920,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 50400,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 50880,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 51360,
+                        "length": 425
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 51785,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 60,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 51840,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 51840,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 52320,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 52560,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 75,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 52680,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 75,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 52690,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 52800,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 52800,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 53280,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 53760,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 53760,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 54240,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 81,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 54240,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 83,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 54360,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 81,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 54480,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 54600,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 54720,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 63,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 54720,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 81,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 54720,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 55200,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 55440,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 55570,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 55680,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 75,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 55680,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 56160,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 56640,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 57120,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 57120,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 57600,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 57600,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 58080,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 58320,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 58450,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 58560,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 58560,
+                        "length": 1200
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 59040,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 59520,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 59520,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 59760,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 60000,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 60120,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 60240,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 60360,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 48,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 60480,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 60480,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 60600,
+                        "length": 360
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 60960,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 60960,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 75,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 61080,
+                        "length": 250
+                      },
+                      {
+                        "pitch": 75,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 61330,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 61440,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 61440,
+                        "length": 1200
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 61920,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 47,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 62400,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 62400,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 62640,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 62880,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 62880,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 63120,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 45,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 63360,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 63360,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 48,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 63840,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 64080,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 64265,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 47,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 64320,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 75,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 64320,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 45,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 64800,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 64800,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 81,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 64800,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 47,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 65280,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 65280,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 65280,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 51,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 65760,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 65760,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 65760,
+                        "length": 425
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 66185,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 66240,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 66240,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 47,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 66720,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 66960,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 75,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 67080,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 75,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 67090,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 40,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 67200,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 67200,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 67200,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 47,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 67680,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 68160,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 68640,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 48,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 69120,
+                        "length": 2880
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 69120,
+                        "length": 425
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 69545,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 69600,
+                        "length": 425
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 70025,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 70080,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 70080,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 71040,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 71520,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 71760,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 47,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 72000,
+                        "length": 2880
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 72000,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 72120,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 72240,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 72480,
+                        "length": 425
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 72480,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 72600,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 72720,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 72850,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 72905,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 72960,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 72960,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 73440,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 73680,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 73920,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 74160,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 74400,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 74400,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 74640,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 45,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 74880,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 74880,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 75120,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 75360,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 75360,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 75600,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 75840,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 75840,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 76080,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 43,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 76320,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 64,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 76320,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 76560,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 42,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 76800,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 76800,
+                        "length": 1200
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 77040,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 40,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 77280,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 77280,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 77520,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 38,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 77760,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 77760,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 78000,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 45,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 78240,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 78240,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 78480,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 78720,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 78720,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 78960,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 48,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 79200,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 79200,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 79440,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 47,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 79680,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 79680,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 79920,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 45,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 80160,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 80160,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 80400,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 43,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 80640,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 80640,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 80640,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 80880,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 81120,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 81120,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 81360,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 81600,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 81600,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 81840,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 53,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 82080,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 62,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 82080,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 82320,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 52,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 82560,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 82560,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 82800,
+                        "length": 1680
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 83040,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 83040,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 83280,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 48,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 83520,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 83520,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 77,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 83760,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 84000,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 84000,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 84240,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 60,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 84480,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 84480,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 84720,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 84960,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 84960,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 85200,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 85440,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 76,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 85440,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 85680,
+                        "length": 720
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 85920,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 78,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 85920,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 79,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 86160,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 54,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 86400,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 81,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 86400,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 86640,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 86880,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 86880,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 87120,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 87360,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 87360,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 72,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 87600,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 87840,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 74,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 87840,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 88080,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 62,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 88320,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 71,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 88320,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 69,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 88560,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 88800,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 88800,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 89040,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 55,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 89280,
+                        "length": 1440
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 89280,
+                        "length": 1200
+                      },
+                      {
+                        "pitch": 60,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 89520,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 89760,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 57,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 90000,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 59,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 90240,
+                        "length": 1920
+                      },
+                      {
+                        "pitch": 62,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 90480,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 50,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 90720,
+                        "length": 480
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 90720,
+                        "length": 240
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 90960,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 66,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 91090,
+                        "length": 192
+                      },
+                      {
+                        "pitch": 43,
+                        "velocity": 48,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 91200,
+                        "length": 960
+                      },
+                      {
+                        "pitch": 67,
+                        "velocity": 62,
+                        "release_velocity": 64,
+                        "channel": 0,
+                        "start": 91200,
+                        "length": 960
+                      }
+                    ],
+                    "ctrls": []
+                  }
+                }
+              },
+              "gain_db": 0.0,
+              "gain_env": [],
+              "fade_in": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "fade_out": {
+                "len": 0,
+                "shape": "EqualPower",
+                "curvature": 0.0
+              },
+              "muted": false,
+              "edit_locked": false,
+              "time_locked": false,
+              "rating": 0,
+              "sync_point": 0,
+              "color": null,
+              "auto_name": null,
+              "stretch": 1.0,
+              "group": null,
+              "loop_id": null
+            }
+          ]
+        }
+      ],
+      "active_playlist": 0,
+      "mixer": {
+        "volume_db": 0.0,
+        "pan": [
+          -0.6,
+          0.6
+        ],
+        "mute": false,
+        "solo": false,
+        "solo_safe": false,
+        "phase_invert": false,
+        "input": "None",
+        "output": "Main",
+        "inserts": [
+          {
+            "plugin": "chorus",
+            "params": {
+              "delay": 12.0,
+              "depth": 35.0,
+              "feedback": 0.0,
+              "mix": 30.0,
+              "rate": 0.15,
+              "spread": 100.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          {
+            "plugin": "room_reverb",
+            "params": {
+              "damping": 3800.0,
+              "decay": 3.5,
+              "diffusion": 70.0,
+              "low_cut": 160.0,
+              "mix": 34.0,
+              "pre_delay": 25.0,
+              "size": 85.0,
+              "width": 100.0
+            },
+            "bypass": false,
+            "active": true,
+            "preset": "<factory default>"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "sends": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "automation_mode": "Read",
+        "trim_db": 0.0,
+        "vca": null,
+        "surround": null
+      },
+      "automation": [],
+      "view": "notes",
+      "hidden": false,
+      "inactive": false,
+      "frozen": false,
+      "comments": "",
+      "folder": null,
+      "folder_open": true,
+      "instrument": {
+        "plugin": "subtractive_synth",
+        "params": {
+          "amp_attack": 5.0,
+          "amp_decay": 1500.0,
+          "amp_release": 500.0,
+          "amp_sustain": 0.0,
+          "cutoff": 2200.0,
+          "filter_decay": 500.0,
+          "filter_env_amount": 18.0,
+          "filter_sustain": 0.0,
+          "osc1_wave": 3.0,
+          "osc2_detune": 2.0,
+          "osc2_semitones": 12.0,
+          "osc2_wave": 2.0,
+          "osc_mix": 22.0,
+          "resonance": 0.0
+        },
+        "bypass": false,
+        "active": true,
+        "preset": "<factory default>"
+      },
+      "ticks_timebase": true,
+      "elastic": null,
+      "pinned": false
+    }
+  ],
+  "sources": [],
+  "videos": [],
+  "busses": [],
+  "outputs": [
+    {
+      "name": "Out 1-2",
+      "first_channel": 0,
+      "format": "Stereo"
+    }
+  ],
+  "markers": [],
+  "groups": [],
+  "auto_names": {},
+  "edit": {
+    "tool": "Smart",
+    "edit_mode": "Slip",
+    "selection": {
+      "start": 0,
+      "end": 0
+    },
+    "selected_tracks": [
+      1
+    ],
+    "selected_clips": [],
+    "selected_sources": [],
+    "playhead": 0,
+    "grid": {
+      "Note": {
+        "value": "Sixteenth",
+        "dotted": false,
+        "triplet": false
+      }
+    },
+    "nudge": {
+      "Seconds": 1.0
+    },
+    "grid_follow_main": false,
+    "nudge_follow_main": false,
+    "grid_clips_markers": false,
+    "grid_lines": true,
+    "main_counter": "MinSecs",
+    "sub_counter": "Samples",
+    "zoom": {
+      "samples_per_px": 1024.0,
+      "scroll": 0,
+      "waveform_zoom": 1.0,
+      "presets": [
+        64.0,
+        256.0,
+        1024.0,
+        4096.0,
+        16384.0
+      ]
+    },
+    "zoom_toggle": null,
+    "rulers": [
+      "bars_beats",
+      "min_secs",
+      "tempo",
+      "meter",
+      "markers"
+    ],
+    "link_timeline_edit": true,
+    "link_track_edit": false,
+    "insertion_follows_playback": false,
+    "loop_playback": false,
+    "pre_post_roll": false,
+    "pre_roll": 88200,
+    "post_roll": 88200,
+    "tab_to_transient": false,
+    "automation_follows_edit": true,
+    "markers_follow_edit": false,
+    "layered_editing": false,
+    "mirrored_midi": false,
+    "click": false,
+    "countoff": false,
+    "countoff_bars": 2,
+    "midi_merge": false,
+    "record_mode": "normal",
+    "loop_record": false,
+    "quickpunch": false,
+    "scrolling": "page",
+    "solo_mode": "sip",
+    "pre_fader_metering": false,
+    "delay_compensation": true,
+    "keyboard_focus": "commands",
+    "timeline_selection": {
+      "start": 0,
+      "end": 0
+    },
+    "flags": [
+      "io.none_is_no_input",
+      "view.clip.gain_line",
+      "view.clip.name",
+      "view.clip.overlap_shadows",
+      "view.marker.ruler_lines",
+      "waveform.peak"
+    ],
+    "values": {}
+  },
+  "next_id": 3,
+  "comments": "",
+  "midi_originals": {}
+}
